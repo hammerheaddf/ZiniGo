@@ -1,2 +1,4 @@
 /issue/
 /ZiniGo/pkg/
+.zinigo-session.json
+.zinigo-session.json.tmp
